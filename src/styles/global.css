@@ -1,11 +1,11 @@
 :root {
-  --bg: #fafaf8; --text: #1a1a1a; --muted: #555;
-  --accent: #2b5c8f; --light-accent: #e8f0f8; --border: #ddd;
-  --callout-bg: #fffdf5; --callout-border: #e6c340;
+  --bg: #f6f8fa; --text: #24313a; --muted: #5b6a75;
+  --accent: #0f3057; --accent-2: #0f6f7a; --light-accent: #eef4f8; --border: #dfe6ec;
+  --callout-bg: #f2f8f8; --callout-border: #0f6f7a;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
-  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   background: var(--bg); color: var(--text);
   line-height: 1.65;
 }
@@ -32,7 +32,7 @@ tr:last-child td { border-bottom: none; }
   padding: .7rem .9rem; margin: .8rem 0 1.2rem; font-size: .9rem;
   border-radius: 0 4px 4px 0;
 }
-.callout strong { color: #8a6d14; }
+.callout strong { color: #0f3057; }
 .steps { counter-reset: step; list-style: none; padding-left: 0; margin: .8rem 0 1.2rem; }
 .steps li {
   counter-increment: step; padding: .35rem 0 .35rem 2rem;
@@ -72,8 +72,8 @@ main img {
 }
 main code:not(pre code) {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  background: #eef3f8;
-  color: #1f3550;
+  background: #eef4f8;
+  color: #0f3057;
   padding: .08rem .3rem;
   border-radius: 4px;
   white-space: normal;
@@ -222,7 +222,7 @@ main code:not(pre code) {
   width: 1.5rem; height: 1.5rem; background: var(--accent); color: #fff;
   border-radius: 5px; font-size: .7rem; font-weight: 700;
 }
-.wordmark:hover .wordmark-mark { background: #1f4a75; }
+.wordmark:hover .wordmark-mark { background: #0f6f7a; }
 
 /* --- Hero --- */
 .hero { margin: 0 0 1.25rem; }
@@ -238,7 +238,7 @@ main code:not(pre code) {
 .stat-card {
   background: #fff; border: 1px solid var(--border);
   border-top: 3px solid var(--accent); border-radius: 10px;
-  padding: 1rem 1.05rem; box-shadow: 0 4px 14px rgba(0,0,0,.05);
+  padding: 1rem 1.05rem; box-shadow: 0 4px 14px rgba(15,48,87,.06);
 }
 .stat-num { font-size: 2.1rem; font-weight: 800; line-height: 1; color: var(--accent); }
 .stat-num small { font-size: 1rem; font-weight: 600; color: var(--muted); margin-left: .1rem; }
@@ -256,7 +256,7 @@ main code:not(pre code) {
   transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
 }
 .nav-card:hover {
-  border-top-color: var(--accent); box-shadow: 0 8px 22px rgba(0,0,0,.08);
+  border-top-color: var(--accent); box-shadow: 0 8px 22px rgba(15,48,87,.09);
   transform: translateY(-2px);
 }
 .nav-title { font-weight: 700; color: var(--accent); }
@@ -287,7 +287,7 @@ main code:not(pre code) {
 .graph-legend { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; margin-bottom: .8rem; font-size: .82rem; color: var(--muted); }
 .graph-legend-item { display: inline-flex; align-items: center; gap: .35rem; }
 .graph-dot { width: .7rem; height: .7rem; border-radius: 50%; display: inline-block; }
-.graph-wrap { position: relative; width: 100%; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: #fafaf8; }
+.graph-wrap { position: relative; width: 100%; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: #f6f8fa; }
 .graph-canvas { width: 100%; height: 88vh; min-height: 560px; cursor: grab; }
 .graph-fallback { width: 100%; height: 300px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1.5rem; color: var(--muted); }
 .graph-panel {

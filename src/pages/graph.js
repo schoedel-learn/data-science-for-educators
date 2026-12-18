@@ -3,7 +3,7 @@ import Layout from "../components/layout";
 import graphData from "../data/site-graph.json";
 
 const GROUPS = {
-  page: { label: "Topic", color: "#2b5c8f" },
+  page: { label: "Topic", color: "#0f3057" },
   concept: { label: "Concept", color: "#d97706" },
   finding: { label: "Finding", color: "#16a34a" },
   term: { label: "Term", color: "#7c3aed" },
@@ -92,7 +92,7 @@ export default function GraphPage() {
           .linkOpacity(0.5)
           .linkWidth(0.6)
           .linkLabel((l) => l.label)
-          .backgroundColor("#fafaf8")
+          .backgroundColor("#f6f8fa")
           .onNodeClick((n) => {
             setSelectedId(n && n.id ? n.id : null);
           })
