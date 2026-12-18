@@ -29,7 +29,7 @@ module.exports = {
         short_name: "NAEP",
         start_url: "/",
         background_color: "#fafaf8",
-        theme_color: "#2b5c8f",
+        theme_color: "#0f3057",
         display: "standalone",
         icon: "src/images/icon.svg",
       },
